@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#faf6f2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>Приглашение | Арман и Айгерім</title>
+    <meta name="description" content="Свадебное приглашение Армана и Айгерім — 19 июля 2026, Алматы, ресторан Royal Tulip">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Арман & Айгерім — Свадьба 19 Июля 2026">
+    <meta property="og:description" content="Мы приглашаем вас разделить с нами этот особенный день!">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+
+    <!-- Opening Screen -->
+    <div class="opening-screen" id="opening-screen" role="dialog" aria-modal="true" aria-label="Свадебное приглашение">
+        <div class="opening-deco opening-deco--top"></div>
+        <div class="opening-card">
+            <div class="opening-rings">💍</div>
+            <span class="section-kicker" data-i18n="openingKicker">Приглашение на свадьбу</span>
+            <h1 class="opening-title" data-i18n="openingTitle">Арман & Айгерім</h1>
+            <p class="opening-subtitle" data-i18n="openingText">Мы приглашаем вас разделить с нами этот особенный день.</p>
+            <button class="btn-primary btn-pulse" id="open-button" data-i18n="openButton">Открыть приглашение</button>
+        </div>
+        <div class="opening-deco opening-deco--bottom"></div>
+    </div>
+
+    <!-- Language Switcher -->
+    <div class="lang-switcher" role="navigation" aria-label="Выбор языка">
+        <button class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang-btn" data-lang="kz" aria-pressed="false">KZ</button>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1200">
+            <span class="section-kicker hero-kicker" data-i18n="heroKicker">Мы женимся</span>
+            <div class="hero-names" aria-label="Арман и Айгерім">
+                <div class="hero-name" data-i18n="heroNameOne">Арман</div>
+                <div class="hero-amp" aria-hidden="true">&</div>
+                <div class="hero-name" data-i18n="heroNameTwo">Айгерім</div>
+            </div>
+            <div class="hero-divider" aria-hidden="true">
+                <span>✦</span>
+            </div>
+            <div class="hero-date" data-i18n="heroDateString">19 Июля 2026</div>
+        </div>
+
+        <!-- Music Module -->
+        <div class="music-module" data-aos="zoom-in" data-aos-delay="600">
+            <audio id="bg-audio" loop preload="none" src="music.mp3"></audio>
+            <button class="music-btn" id="music-btn" aria-label="Включить музыку" title="Включить музыку">
+                <svg class="music-ring" viewBox="0 0 200 200" aria-hidden="true">
+                    <path id="curve" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" fill="transparent"/>
+                    <text class="music-ring-text">
+                        <textPath href="#curve" startOffset="0">
+                            • PLAY MUSIC • МУЗЫКА • PLAY MUSIC •
+                        </textPath>
+                    </text>
+                </svg>
+                <div class="music-icon" id="music-icon" aria-hidden="true">🎵</div>
+            </button>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+            <span class="scroll-arrow">↓</span>
+        </div>
+    </header>
+
+    <!-- Intro Text -->
+    <section class="intro" data-aos="fade-up">
+        <span class="section-kicker" data-i18n="introEyebrow">Дорогие родные и близкие!</span>
+        <h2 class="section-title" data-i18n="introTitle">Будем счастливы видеть вас</h2>
+        <p class="invite-text" data-i18n="introText1">
+            В нашей жизни наступает самый волнующий и долгожданный день.
+            Мы хотим разделить наше счастье с теми, кто нам особенно дорог!
+        </p>
+        <div class="parents-block" data-aos="fade-up" data-aos-delay="150">
+            <div class="parents-divider" aria-hidden="true">❦</div>
+            <p class="parents-label" data-i18n="parentsLabel">Приглашают родители:</p>
+            <p class="parents-names" data-i18n="parentsNames">Марат - Сәуле</p>
+        </div>
+    </section>
+
+    <!-- Polaroid Showcase -->
+    <section class="photo-showcase" aria-label="Фотографии">
+        <div class="aesthetic-photo" data-aos="fade-right" data-aos-duration="900">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=400&auto=format&fit=crop"
+                 alt="Свадебные цветы" loading="lazy" width="400" height="500">
+            <div class="photo-caption">Love</div>
+        </div>
+        <p class="hashtag-text" data-aos="fade-up">
+            #АрманАйгерім
+        </p>
+        <div class="aesthetic-photo tilt-right" data-aos="fade-left" data-aos-duration="900">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=400&auto=format&fit=crop"
+                 alt="Свадебный декор" loading="lazy" width="400" height="500">
+            <div class="photo-caption">Forever</div>
+        </div>
+    </section>
+
+    <!-- Event Details -->
+    <section class="details" id="details" data-aos="fade-up">
+        <span class="section-kicker" data-i18n="detailsEyebrow">Программа дня</span>
+        <h2 class="section-title" data-i18n="detailsTitle">Где и когда?</h2>
+
+        <div class="details-stack">
+            <div class="detail-card" data-aos="fade-up" data-aos-delay="50">
+                <div class="detail-icon" aria-hidden="true">📅</div>
+                <div class="detail-content">
+                    <h3 data-i18n="dateLabel">Дата</h3>
+                    <p data-i18n="dateValue">19 Июля 2026 года</p>
+                </div>
+            </div>
+            <div class="detail-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="detail-icon" aria-hidden="true">⏰</div>
+                <div class="detail-content">
+                    <h3 data-i18n="timeLabel">Время</h3>
+                    <p data-i18n="timeValue">Сбор гостей: 17:00</p>
+                </div>
+            </div>
+            <div class="detail-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="detail-icon" aria-hidden="true">📍</div>
+                <div class="detail-content">
+                    <h3 data-i18n="placeLabel">Место</h3>
+                    <p data-i18n="placeValue">Ресторан «Royal Tulip», Алматы</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-btn-wrap" data-aos="fade-up" data-aos-delay="200">
+            <a href="https://2gis.kz/almaty/firm/70000001019183422"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-primary btn-map"
+               data-i18n="mapBtn">Показать на карте</a>
+        </div>
+    </section>
+
+    <!-- Dress Code Palette -->
+    <section class="palette" data-aos="fade-up">
+        <span class="section-kicker" data-i18n="paletteEyebrow">Дресс-код</span>
+        <h2 class="section-title" data-i18n="paletteTitle">Пожелания по цвету</h2>
+        <p class="invite-text palette-text" data-i18n="paletteText">Мы будем признательны, если вы поддержите цветовую гамму нашего праздника в своих нарядах.</p>
+
+        <div class="palette-row" role="list" aria-label="Палитра цветов">
+            <div class="swatch-item" style="background: #efe4d6;" role="listitem" title="Слоновая кость"></div>
+            <div class="swatch-item" style="background: #e6bbaa;" role="listitem" title="Пыльная роза"></div>
+            <div class="swatch-item" style="background: #bda297;" role="listitem" title="Мокко"></div>
+            <div class="swatch-item" style="background: #9ab09a;" role="listitem" title="Шалфей"></div>
+        </div>
+        <div class="palette-labels" aria-hidden="true">
+            <span>Слоновая кость</span>
+            <span>Пыльная роза</span>
+            <span>Мокко</span>
+            <span>Шалфей</span>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="timer-section" data-aos="fade-up">
+        <span class="section-kicker" data-i18n="timerEyebrow">Обратный отсчет</span>
+        <h2 class="section-title" data-i18n="timerTitle">До события осталось</h2>
+
+        <div class="timer-grid" role="timer" aria-live="off">
+            <div class="timer-box">
+                <span class="timer-num" id="t-days">00</span>
+                <span class="timer-unit" data-i18n="tDays">Дней</span>
+            </div>
+            <div class="timer-sep" aria-hidden="true">:</div>
+            <div class="timer-box">
+                <span class="timer-num" id="t-hours">00</span>
+                <span class="timer-unit" data-i18n="tHours">Часов</span>
+            </div>
+            <div class="timer-sep" aria-hidden="true">:</div>
+            <div class="timer-box">
+                <span class="timer-num" id="t-mins">00</span>
+                <span class="timer-unit" data-i18n="tMins">Минут</span>
+            </div>
+            <div class="timer-sep" aria-hidden="true">:</div>
+            <div class="timer-box">
+                <span class="timer-num" id="t-secs">00</span>
+                <span class="timer-unit" data-i18n="tSecs">Секунд</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section" id="rsvp" data-aos="fade-up">
+        <span class="section-kicker" data-i18n="rsvpEyebrow">Ваше присутствие</span>
+        <h2 class="section-title" data-i18n="rsvpTitle">Анкета гостя</h2>
+        <p class="invite-text rsvp-subtitle" data-i18n="rsvpSubtitle">Пожалуйста, подтвердите свое присутствие до 10 Июля 2026.</p>
+
+        <form class="rsvp-form" id="rsvp-form" novalidate>
+            <div class="form-group">
+                <label class="form-label" for="rsvp-name" data-i18n="rsvpName">Ваше имя и фамилия</label>
+                <input type="text" id="rsvp-name" class="form-input" required autocomplete="name"
+                       placeholder="Имя Фамилия">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="rsvp-attendance" data-i18n="rsvpAttendance">Сможете ли вы прийти?</label>
+                <select id="rsvp-attendance" class="form-select" required>
+                    <option value="" disabled selected data-i18n="rsvpSelect">Выберите...</option>
+                    <option value="yes" data-i18n="rsvpYes">Да, с удовольствием!</option>
+                    <option value="no" data-i18n="rsvpNo">К сожалению, не смогу</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit" data-i18n="rsvpSubmit">Отправить</button>
+        </form>
+
+        <div class="rsvp-success" id="rsvp-success" aria-live="polite" hidden>
+            <div class="rsvp-success-icon">🎉</div>
+            <p data-i18n="rsvpSuccessMsg">Спасибо! Мы вас ждём!</p>
+        </div>
+    </section>
+
+    <footer role="contentinfo">
+        <div class="footer-monogram">А &amp; А</div>
+        <div class="footer-year">2026</div>
+        <div class="footer-tagline" data-i18n="footerTagline">С любовью ❤️</div>
+    </footer>
+
+</div>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
